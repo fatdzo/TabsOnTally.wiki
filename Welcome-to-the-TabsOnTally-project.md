@@ -1,4 +1,4 @@
-This is an android app project that I have participated at the "Tabs on Tallahassee" hackathon organized by the Orlando Sentinel on 1/16/2016.
+This is an android app project that I have participated at the "Tabs on Tallahassee" hackathon organized by the Orlando Sentinel on 1/16/2016. It is still an ongoing project, anyone wanting to participate is more than welcome.
 
 The task was: "Using the Tabs on Tallahassee API, build a digital tool that makes data from the Florida House and/or Senate easier to access and that will help everyday citizens find legislation that matters to them."
 
