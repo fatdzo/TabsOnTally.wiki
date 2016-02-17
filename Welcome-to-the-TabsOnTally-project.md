@@ -15,8 +15,8 @@ Name: TabsOnTally
 
 Idea: Shortly said the main idea would be user engagement. It will present the latest list of bills to the user with the votes of their county legislator. The user can then read up on the bill and can contact their legislator from the app and inquire about the vote the legislator has made.
 
-Members: Android team -> Marko Markovic, John Li
-         IOS team -> Jim Diaz
+Members: Android team -> Marko Markovic & John Li
+         /IOS team -> Jim Diaz
 
 Project lead: Marko Markovic
 
