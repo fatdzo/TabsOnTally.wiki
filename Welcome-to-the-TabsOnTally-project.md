@@ -20,4 +20,4 @@ Members: **(Android team) Marko Markovic & John Li**
 
 Project lead: Marko Markovic
 
-Platform: Android and IOS. Currently only the code base for the Android version is available. I am planning on deploying the working version of the app to the app store.
+Platform: Android and IOS. Currently only the code base for the Android version is available. I am planning on deploying a demo version of the app to the app store in the near future.
